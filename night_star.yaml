@@ -27,6 +27,7 @@ payload:
   - DOMAIN-SUFFIX,salesmartly.com
   - DOMAIN-SUFFIX,nodeseek.com
   - DOMAIN-SUFFIX,onorca.dev
+  - DOMAIN-SUFFIX,orca.dev
   - PROCESS-NAME,com.okinc.okex.gp
   - PROCESS-NAME,*google*
   - PROCESS-NAME,com.twitter.android
